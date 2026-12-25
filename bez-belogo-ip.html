@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Как подключиться к дому без белого IP-адреса</title>
+<meta name="description" content="Облако производителя, mesh-VPN, арендованный сервер и IPv6: как получить доступ к камере, файлам и компьютеру за серым адресом.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://dmitriyfod.github.io/porty-i-nat/bez-belogo-ip">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Как подключиться к дому без белого IP-адреса">
+<meta property="og:description" content="Облако производителя, mesh-VPN, арендованный сервер и IPv6: как получить доступ к камере, файлам и компьютеру за серым адресом.">
+<meta property="og:url" content="https://dmitriyfod.github.io/porty-i-nat/bez-belogo-ip">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&family=Ubuntu+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Доступ домой без белого IP: четыре рабочих способа", "description": "Облако производителя, mesh-VPN, арендованный сервер и IPv6: как получить доступ к камере, файлам и компьютеру за серым адресом.", "inLanguage": "ru", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://dmitriyfod.github.io/porty-i-nat/bez-belogo-ip", "author": {"@type": "Organization", "name": "Mamba VPN"}, "publisher": {"@type": "Organization", "name": "Mamba VPN"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Можно ли обойтись удалённым рабочим столом?", "acceptedAnswer": {"@type": "Answer", "text": "Да, программы удалённого доступа работают за серым адресом. Включите в них двухфакторный вход и список разрешённых устройств."}}, {"@type": "Question", "name": "Поможет ли обычный VPN-сервис?", "acceptedAnswer": {"@type": "Answer", "text": "Как правило, нет. Он выдаёт общий адрес на многих клиентов и не принимает входящие соединения к вам."}}]}]}</script>
+</head>
+<body class="side">
+<a class="skip" href="#m">К содержанию</a>
+<header class="site"><a class="brand" href="./">Порты и NAT</a><p class="tag">Белый и серый IP, проброс портов и строгий NAT без лишней теории</p><nav class="menu" aria-label="Разделы"><a href="./">Главная</a><a href="./belyj-ili-seryj">Белый или серый</a><a href="./probros-porta">Проброс порта</a><a href="./strogij-nat">Строгий NAT</a><a href="./bez-belogo-ip" aria-current=page>Без белого IP</a><a href="./bezopasnost">Безопасность</a></nav></header>
+<main id="m"><div class="hero"><div class="ht"><h1>Доступ домой без белого IP: четыре рабочих способа</h1><p class="meta">Обновлено 25 декабря 2026</p></div></div><div class="grid"><article><div class="answer"><b>Коротко</b><p>Если провайдер не даёт белый адрес, пусть дом сам подключается наружу. Проще всего облако производителя роутера или камеры, гибче всего частная mesh-сеть между вашими устройствами.</p></div>
+<h2 id="r1">Сравнение</h2>
+<div class="tw" tabindex="0"><table><thead><tr><th scope="col">Способ</th><th scope="col">Сложность</th><th scope="col">Кому подойдёт</th></tr></thead><tbody><tr><td>Облако роутера или камеры</td><td>низкая</td><td>посмотреть камеру, зайти в панель</td></tr><tr><td>Mesh-VPN между устройствами</td><td>средняя</td><td>файлы, удалённый рабочий стол</td></tr><tr><td>Свой сервер с белым адресом</td><td>высокая</td><td>несколько домов, полный контроль</td></tr><tr><td>IPv6</td><td>средняя</td><td>если его дают и дома, и в мобильной сети</td></tr></tbody></table></div>
+<h2 id="r2">Как работает mesh-VPN</h2>
+<p>Программа ставится на домашний компьютер и на телефон. Оба подключаются наружу, координационный сервер знакомит их друг с другом, и они соединяются напрямую или через посредника. Проброс порта не нужен. Проверьте заранее, что сервис работает у вашего провайдера.</p>
+<h2 id="r3">Свой сервер</h2>
+<ol><li>Арендуйте недорогой виртуальный сервер с белым адресом.</li><li>Настройте на нём WireGuard.</li><li>Подключите к нему домашний роутер и телефон.</li><li>В настройках разрешите им видеть друг друга.</li></ol>
+<p>Дальше телефон обращается к дому через этот сервер. Скорость ограничена его каналом.</p>
+<h2 id="r4">Чего избегать</h2>
+<ul><li>Случайных программ «удалённого доступа» по совету незнакомца из звонка.</li><li>Открытых трансляций камеры без пароля.</li></ul>
+<h2 id="r5">Частые вопросы</h2><div class="faq"><details><summary>Можно ли обойтись удалённым рабочим столом?</summary><p>Да, программы удалённого доступа работают за серым адресом. Включите в них двухфакторный вход и список разрешённых устройств.</p></details><details><summary>Поможет ли обычный VPN-сервис?</summary><p>Как правило, нет. Он выдаёт общий адрес на многих клиентов и не принимает входящие соединения к вам.</p></details></div></article><nav class="toc" aria-label="Содержание"><b>На странице</b><a href="#r1">Сравнение</a><a href="#r2">Как работает mesh-VPN</a><a href="#r3">Свой сервер</a><a href="#r4">Чего избегать</a><a href="#r5">Частые вопросы</a></nav></div><section class="more"><h2>Читайте дальше</h2><div class="cards"><a href="./belyj-ili-seryj"><b>Белый или серый</b><span>Сравниваем адрес в роутере с адресом на сайте проверки, разбираем диапазоны серых адресов и CGNAT и выясняем, как получить белый.</span></a><a href="./probros-porta"><b>Проброс порта</b><span>Как закрепить адрес устройства, создать правило проброса порта, открыть файрвол и убедиться, что порт доступен из интернета.</span></a><a href="./strogij-nat"><b>Строгий NAT</b><span>Что означают типы NAT 1, 2, 3 и открытый, умеренный, строгий, почему не слышно друзей в голосовом чате и как это исправить.</span></a><a href="./bezopasnost"><b>Безопасность</b><span>Какие порты нельзя открывать в интернет, как проверить старые правила и почему домашний VPN безопаснее проброса камеры и рабочего стола.</span></a></div></section></main>
+<footer class="site-foot"><p>Сайт ведёт команда проекта Mamba VPN. «VPN Журнал» и «Что с интернетом», куда ведут некоторые ссылки, тоже наши проекты.</p><p>Материалы справочные. Названия пунктов меню зависят от версии системы и устройства.</p></footer>
+</body>
+</html>
